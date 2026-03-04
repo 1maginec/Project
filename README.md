@@ -1,10 +1,22 @@
-用户端 初始化实例，选择Key bit -> e函数生成密文
--> 修改Key bit
+# aes-cbc-project
 
-aes流程 -> keyexpansion -> XOR key -> iteration 10 times -> output
+A small AES-CBC encryption implementation with a from-scratch AES core, PKCS#7 padding, HMAC-SHA256 authentication, FastAPI backend, and a web UI for text workflows.
 
-block 输入string 修改成 4x4二维bytes matrix
+## Quick Start
 
+```bash
+uv sync
+uv run uvicorn aescbc.main:app --app-dir src
+```
 
- - PPT
- - code & demo(video) 
+Open `http://127.0.0.1:8000`.
+
+For development setup, architecture notes, API details, and change workflow, see [docs/dev-manual.md](docs/dev-manual.md).
+
+## Security Note
+
+This repository is for coursework and demonstration. Do not use this implementation as-is for production cryptographic workloads.
+
+## Tip
+
+For AES key generation, we recommend: [randomkeygen](https://randomkeygen.com/aes-key)
